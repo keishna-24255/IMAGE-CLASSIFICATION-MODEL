@@ -60,6 +60,9 @@ Classification Report (Precision, Recall, F1-Score)
 These metrics confirm how well the model predicts each category.
 
 #OUTPUT
+<img width="902" height="419" alt="Image" src="https://github.com/user-attachments/assets/17f6f758-e512-4b58-bf29-0d69f7f6de0c" />
+
+<img width="549" height="417" alt="Image" src="https://github.com/user-attachments/assets/67485fb9-b250-4516-ba19-277d5dfeb26a" />
 
 
 Upload an image
